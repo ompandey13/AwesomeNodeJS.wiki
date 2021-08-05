@@ -1,5 +1,3 @@
-# Code Reviews
-
 This template documents how to review code. Helpful for new and remote employees to get and stay aligned.
 
 # Philosophy
