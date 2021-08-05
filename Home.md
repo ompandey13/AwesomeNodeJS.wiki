@@ -31,7 +31,7 @@ Your PR descriptions should be an extension of your commit messages. Write about
 - Make two passes over the PR if it's substantial.
     - On the first pass, come to an understanding of the code change at a high level.
     - On the second pass, pay more attention to semantic details.
-    - On third pass, check performance related things.
+    - On third pass, check performance-related things.
 
 # Examples
 
@@ -261,7 +261,8 @@ This is also a great help when refactoring or adding new requirements to existin
 
 Best practices for structuring queries
 
-![Code%20Reviews%205cd00a3cf6404031b15b8adeb922bb16/Untitled.png](Code%20Reviews%205cd00a3cf6404031b15b8adeb922bb16/Untitled.png)
+
+![](https://raw.githubusercontent.com/ompandey13/AwesomeNodeJS/master/Untitled.png)
 
 Using indexes can sometimes be counterproductive. For example, if your tables are frequently hit by `INSERT`, `UPDATE`, or `DELETE` statements, then your overall performance could drop because indexes must be modified after those operations.
 
